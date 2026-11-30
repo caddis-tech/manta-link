@@ -2,8 +2,12 @@
 
 This repository follows the Caddis engineering standards. Read them before your first edit,
 commit, or pull request: `../../../AGENTS.md` when this repository is cloned into caddis-hq's
-`repos/`, as bootstrap does, and https://github.com/caddis-tech/caddis-hq/blob/main/AGENTS.md
-otherwise. What follows is only what is specific to this repository.
+`repos/`, as bootstrap does. Otherwise a person reads
+https://github.com/caddis-tech/caddis-hq/blob/main/AGENTS.md in a signed-in browser, and an
+assistant runs
+`gh api repos/caddis-tech/caddis-hq/contents/AGENTS.md -H "Accept: application/vnd.github.raw"`,
+because that page is private and an assistant gets "not found" there. What follows is only what
+is specific to this repository.
 
 **If this copy is not inside caddis-hq, say so first.** Look for caddis-hq in the folders above
 this one: a folder that holds both `repos.yml` and `AGENTS.md`. If there is none, tell the person
